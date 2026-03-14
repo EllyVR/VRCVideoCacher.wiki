@@ -1,3 +1,3 @@
-- `--nogui` run in command line only mode without UI.
+- `--no-gui` run in command line only mode without UI.
 - `--bypass-admin-warning` if you _really_ need to run as admin for some unknown reason.
 - `--minimized` start program in a minimized state.
