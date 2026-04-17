@@ -1,2 +1,5 @@
 - `--no-gui` run in command line only mode without UI.
 - `--bypass-admin-warning` if you _really_ need to run as admin for some unknown reason.
+- `--disable-error-reporting` disable error reporting.
+- `--global-path` whether or not to use global path for tooling.
+- `--kill-existing-instance` will kill existing instances of vrcvc and continue starting the new one.
