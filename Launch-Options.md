@@ -1,5 +1,7 @@
 - `--no-gui` run in command line only mode without UI.
 - `--bypass-admin-warning` if you _really_ need to run as admin for some unknown reason.
 - `--disable-error-reporting` disable error reporting.
-- `--global-path` whether or not to use global path for tooling.
+- `--global-path` use yt-dlp and other tools from your system PATH instead of the bundled ones, also disables auto-updating them.
 - `--kill-existing-instance` will kill existing instances of vrcvc and continue starting the new one.
+- `--no-ovr` disable SteamVR integration (background app registration and auto-launch with SteamVR).
+- `--no-steam` (Steam version only) skip Steam initialization, allowing it to run without Steam running.
